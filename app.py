@@ -98,9 +98,8 @@ st.markdown(
         display: none !important;
     }
 
-    /* Kartu KPI (Responsif terhadap lebar kartu & zoom browser) */
+    /* Kartu KPI (Ukuran konsisten di Tab 1-3, otomatis mengecil saat zoom/layar menyempit) */
     div[data-testid="stMetric"] {
-        container-type: inline-size;
         background-color: #FFFFFF;
         border: 1px solid #E2E8F0;
         border-top: 4px solid #2563EB;
@@ -117,19 +116,19 @@ st.markdown(
     div[data-testid="stMetricLabel"] * {
         color: #475569;
         font-weight: 600;
-        font-size: clamp(0.68rem, 5.5cqw, 0.88rem) !important;
+        font-size: clamp(0.72rem, 0.95vw, 0.88rem) !important;
         white-space: normal !important;
     }
     div[data-testid="stMetricValue"],
     div[data-testid="stMetricValue"] * {
         color: #0F172A;
         font-weight: 800;
-        font-size: clamp(0.8rem, 10cqw, 1.85rem) !important;
+        font-size: clamp(0.85rem, 1.9vw, 1.75rem) !important;
         line-height: 1.2 !important;
     }
     div[data-testid="stMetricDelta"],
     div[data-testid="stMetricDelta"] * {
-        font-size: clamp(0.66rem, 5cqw, 0.84rem) !important;
+        font-size: clamp(0.68rem, 0.9vw, 0.84rem) !important;
         white-space: normal !important;
     }
 
