@@ -2,7 +2,7 @@
 
 Dashboard analitik bisnis interaktif berbasis **Streamlit, Pandas, dan Plotly** untuk mengevaluasi profitabilitas transaksi retail omnichannel (`Toko`, `Shopee`, `Tokopedia`, `Website`). Proyek ini membantu pemilik toko melihat mana channel dan produk yang benar-benar menghasilkan profit bersih, melacak transaksi rugi akibat biaya tersembunyi dan diskon, serta mensimulasikan untung/rugi sebelum menentukan harga promo.
 
-> **Live Demo:** *Tambahkan link Streamlit Community Cloud di sini setelah deploy.*
+> **Live Demo:** https://retail-profitability-dashboard-marketing2.streamlit.app/
 
 ---
 

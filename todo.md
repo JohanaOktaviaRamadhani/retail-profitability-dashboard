@@ -27,4 +27,4 @@
 ## Jam 5: Finishing & Deploy
 - [x] Ambil 3 screenshot dashboard dan simpan ke `assets/` (`tab1.png`, `tab2.png`, `tab3.png`)
 - [x] Tulis & perbarui `README.md` dan `todo.md`
-- [ ] Commit & push ke GitHub, lalu deploy ke Streamlit Community Cloud (tambahkan link Live Demo di `README.md`)
+- [x] Commit & push ke GitHub, lalu deploy ke Streamlit Community Cloud (tambahkan link Live Demo di `README.md`)

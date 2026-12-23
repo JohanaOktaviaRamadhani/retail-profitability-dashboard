@@ -98,13 +98,14 @@ st.markdown(
         display: none !important;
     }
 
-    /* Kartu KPI */
+    /* Kartu KPI (Responsif terhadap lebar kartu & zoom browser) */
     div[data-testid="stMetric"] {
+        container-type: inline-size;
         background-color: #FFFFFF;
         border: 1px solid #E2E8F0;
         border-top: 4px solid #2563EB;
         border-radius: 12px;
-        padding: 16px 18px;
+        padding: 14px 14px;
         box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
         transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
@@ -115,11 +116,19 @@ st.markdown(
     div[data-testid="stMetricLabel"] {
         color: #475569;
         font-weight: 600;
-        font-size: 0.88rem;
+        font-size: clamp(0.74rem, 6cqw, 0.88rem) !important;
     }
-    div[data-testid="stMetricValue"] {
+    div[data-testid="stMetricValue"],
+    div[data-testid="stMetricValue"] > div {
         color: #0F172A;
         font-weight: 800;
+        font-size: clamp(0.95rem, 11cqw, 1.95rem) !important;
+        line-height: 1.2 !important;
+    }
+    div[data-testid="stMetricDelta"],
+    div[data-testid="stMetricDelta"] > div {
+        font-size: clamp(0.72rem, 5.5cqw, 0.86rem) !important;
+        white-space: normal !important;
     }
 
     /* Chip Multiselect Biru Tua */
