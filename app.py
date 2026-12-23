@@ -113,21 +113,23 @@ st.markdown(
         transform: translateY(-2px);
         box-shadow: 0 6px 14px rgba(30, 58, 138, 0.08);
     }
-    div[data-testid="stMetricLabel"] {
+    div[data-testid="stMetricLabel"],
+    div[data-testid="stMetricLabel"] * {
         color: #475569;
         font-weight: 600;
-        font-size: clamp(0.74rem, 6cqw, 0.88rem) !important;
+        font-size: clamp(0.68rem, 5.5cqw, 0.88rem) !important;
+        white-space: normal !important;
     }
     div[data-testid="stMetricValue"],
-    div[data-testid="stMetricValue"] > div {
+    div[data-testid="stMetricValue"] * {
         color: #0F172A;
         font-weight: 800;
-        font-size: clamp(0.95rem, 11cqw, 1.95rem) !important;
+        font-size: clamp(0.8rem, 10cqw, 1.85rem) !important;
         line-height: 1.2 !important;
     }
     div[data-testid="stMetricDelta"],
-    div[data-testid="stMetricDelta"] > div {
-        font-size: clamp(0.72rem, 5.5cqw, 0.86rem) !important;
+    div[data-testid="stMetricDelta"] * {
+        font-size: clamp(0.66rem, 5cqw, 0.84rem) !important;
         white-space: normal !important;
     }
 
